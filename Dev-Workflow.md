@@ -1,5 +1,3 @@
-# dev workflow
-
 - work is picked from our tasks board to avoid invisible work, auto-assigned and moved to in progress
 - git workflow follows [chingu's](https://github.com/chingu-voyages/Handbook/blob/main/docs/resources/techresources/gitgithub.md#the-workflow)
 - commit message format follows [conventional commits](https://www.conventionalcommits.org/en/v1.0.0)
