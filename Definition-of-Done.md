@@ -1,8 +1,8 @@
-* Coding standards are respected
+* [Coding standards](https://github.com/chingu-voyages/V59-tier3-team-32/wiki/Coding-Standards) are respected
 * No new bugs are introduced
-* CI & tests are passed
-* The staging deployment is successful
-* The code is peer-reviewed
+* CI & tests are passing
+* Staging deployment is successful
+* Code is peer-reviewed
 * Documentation is updated
-* Design is validated by the  designers
-* The result is demoed to and validated by the Product Owner.
+* Design is validated by our designers
+* Result is demoed to and validated by the Product Owner.
