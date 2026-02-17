@@ -1,1 +1,1 @@
-“An app for Chingus who need to practice for job interviews, (app name) offers role-specific interview questions and instant feedback. Unlike other platforms, our app focuses on helping Chingus improve confidence and readiness for real-world interviews.”
+“An app for Chingus who need to practice for job interviews, Confido offers role-specific interview questions and instant feedback. Unlike other platforms, our app focuses on helping Chingus improve confidence and readiness for real-world interviews.”
